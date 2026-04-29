@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Electron files use require() which is valid in Electron context
+    "electron/**",
   ]),
 ]);
 
